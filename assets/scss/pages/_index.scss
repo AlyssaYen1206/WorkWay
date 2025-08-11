@@ -1,0 +1,62 @@
+.main {
+  padding-top: 80px;
+  padding-bottom: 80px;
+  background-color: #F0F3F5;
+}
+
+.bg-grey {
+  background-color: #e0e5eb;
+}
+
+.btn{  
+  border: 1px solid #D1D9E1;
+}
+
+.nav-pills .nav-link {
+  border: 1px solid #D1D9E1;
+  background: #FCFCFD;
+  border-radius: 16px;
+}
+
+.nav-pills .nav-link.active {
+  background-color: #E0E5EB;
+  color: #141A1F;
+}
+
+.booking-Record .title {
+  color: #4a69e8;
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0%;
+}
+
+.booking-Record .describe {
+  color: #667f99;
+  font-weight: 400;
+  font-size: 18px;
+}
+
+.table tr.Completed td{
+  color:#D1D9E1;
+}
+
+.userProfile-left,
+.career-left{
+    width: 300px; 
+    flex-shrink: 0;
+}
+
+.material-icons-outlined{
+  width: 20px;
+  height: 20px;
+}
+
+textarea.textarea-height{
+  height: 160px !important;
+}
+
+.note{
+  font-size: $font-size-sm;
+  color:#667f99;
+}
